@@ -22,6 +22,7 @@ IGNORE = [
     "thumbs.db",
     ".idea",
     "venv",
+    "tests",
 ]
 _COLOR_ESCAPE = "\x1b[{}m"
 _COLORS = {
